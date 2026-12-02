@@ -1,0 +1,49 @@
+# Local projects, photographs and exports (never commit these directories).
+/data/
+/patches/
+/examples/*
+!/examples/synthetic-front.png
+
+# Python environments, bytecode, build and test output.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+*.egg-info/
+/build/
+/dist/
+
+# Frontend dependencies and generated assets.
+node_modules/
+/frontend/vendor/
+/test-results/
+/playwright-report/
+/playwright/.cache/
+
+# Local configuration, credentials and editor/OS artifacts.
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+*.patch
