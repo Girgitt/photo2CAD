@@ -2,6 +2,18 @@
 
 Local-first photographic metrology prototype for manual CNC faceplate design. React 18 + FastAPI REST API, NumPy least-squares fitting, Pillow resampling. No LLM, cloud, or external image services. Python 3.11+ and Node.js 20+ recommended. Tested Python 3.13 and Node 22.
 
+## Application preview
+
+<!-- photo2cad-demo:start -->
+
+![Photo2CAD calibration workspace with synthetic motherboard, reference measurements and calibrated SolidCraft export](docs/images/photo2cad-workspace.png)
+
+*Actual application screenshot generated with Playwright using the synthetic demo image. Blue: X references; green: Y references; amber: independent checks. The output panel reports the full canvas width for SolidCraft.*
+
+Regenerate this preview with `./scripts/generate-readme.sh` after installing the dependencies using `./scripts/setup.sh`. The generator uses a fresh temporary server and project store; it never loads private photos or projects. Commit the generated PNG together with README.md.
+
+<!-- photo2cad-demo:end -->
+
 ## Run on Linux
 
 ```bash

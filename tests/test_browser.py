@@ -246,3 +246,15 @@ def test_axis_lock_and_two_point_straightening(server,tmp_path,demo_photo):
         expect(page.get_by_label('Distance for pair 1')).to_have_value('140')
         assert not errors,errors
         browser.close()
+
+
+def test_readme_workspace_capture(server, demo_photo):
+    """The documentation screenshot uses the same real UI as the application."""
+    import io
+    from scripts.generate_readme import capture_workspace
+    png = capture_workspace(server, demo_photo)
+    with Image.open(io.BytesIO(png)) as image:
+        assert image.format == 'PNG'
+        assert image.width == 1440
+        assert image.height >= 1000
+        image.verify()

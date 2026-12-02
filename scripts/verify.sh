@@ -2,7 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 PYTHON=${PYTHON:-.venv/bin/python}
-"$PYTHON" -m pytest -q tests/test_calibration.py tests/test_api.py
+"$PYTHON" -m pytest -q tests/test_calibration.py tests/test_api.py tests/test_readme.py
 npm test
 node --check frontend/app.js
 if [[ "${1:-}" != '--unit-only' ]]; then
